@@ -15,6 +15,7 @@ This code belongs to the companies, so it isn't public. I'm happy to explain how
 
 ### Code you can read here
 
+- [Daily job finder](https://github.com/julardos/n8n-job-finder): reads 109 job sources every evening, scores new jobs with AI and emails me the best ones. n8n and JavaScript.
 - [Darkest Dungeon Companion](https://github.com/julardos/Darkest-Dungeon-Companion): a team builder and planning tool for a game I play. Vue 3 and Laravel.
 - [Paid content platform](https://github.com/julardos/content-dev-test): creators, posts, subscriptions and payments. Laravel, Vue and Inertia. Made as a technical test in 2023.
 
