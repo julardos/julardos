@@ -2,7 +2,7 @@ o# Hi, I'm Julardo 👋
 
 I build web apps and AI automation, and I like knowing how the business behind them works. I'm a developer from Surabaya, Indonesia, with 4+ years of PHP/Laravel and JavaScript, a PMP certification and an MSc in Entrepreneurship from Bayes Business School, London.
 
-I'm looking for a developer or technical project manager role in Germany or other EU country.
+I'm looking for a developer or technical project manager role in Germany or another EU country.
 
 ### Things I've built
 
